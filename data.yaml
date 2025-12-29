@@ -1,0 +1,8 @@
+# SIRST����СĿ�������ݼ�
+train: ./datasets/images/train
+val: ./datasets/images/val
+test: ./datasets/images/test
+
+nc: 4
+names: ['Plane', 'Drone', 'Heli', 'Bird']
+
